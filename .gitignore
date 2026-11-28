@@ -1,0 +1,41 @@
+# ------------------------------------------------------------
+# Dados gerados (recriados pelo gerador; 100 MB a 1 GB cada)
+# ------------------------------------------------------------
+arquivos_teste/
+referencias/
+trabalho/
+
+# ------------------------------------------------------------
+# Compilados
+# ------------------------------------------------------------
+*.class
+classes/
+classes_gerador/
+__pycache__/
+*.pyc
+*.so
+*.o
+build/
+experimentos/**/*.c
+radix_paralelo_v3
+radix_sequencial_v4
+radix_seq_O0
+radix_seq_O2
+radix_seq_O3
+
+# ------------------------------------------------------------
+# Saídas temporárias dos scripts
+# ------------------------------------------------------------
+.bench_v5_*/
+.bench_java_*/
+falhas_v5_*/
+falhas_java_v3_*/
+relatorio_testes_*.txt
+saida*.txt
+
+# Resultados de rodadas novas ficam fora do git até serem revisados.
+# As rodadas da monografia estão em resultados/ e continuam versionadas.
+metricas_*.csv
+energia_*.csv
+ambiente_*.txt
+!resultados/**
